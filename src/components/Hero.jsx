@@ -9,10 +9,10 @@ const Hero = () => {
   return (
     <div
       id="hero"
-      className=" relative w-full min-h-[200vh] md:min-h-screen flex  text-white"
+      className=" relative w-full min-h-[180vh] md:min-h-screen flex  text-white"
     >
       <DarkVeil />
-      <div className="absolute z-10 w-full flex flex-col gap-y-5 gap-x-7 items-center lg:items-start md:flex-row md:justify-between  px-[5vw] md:px-[2vw] lg:px-[8vw] pt-[14vh]">
+      <div className="absolute z-10 w-full flex flex-col gap-y-5 gap-x-7 items-center lg:items-start md:flex-row md:justify-between  px-[2vw]  lg:px-[8vw] pt-[14vh]">
         <div className="lg:w-[35vw]  flex flex-col  gap-y-5 pt-[7vh]">
           <motion.h1
             className="text-5xl font-bold"
