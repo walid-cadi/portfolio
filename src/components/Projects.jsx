@@ -4,6 +4,7 @@ import TiltedCard from "./Bits/TiltedCard";
 import lions from "../assets/images/projectsimg/lionsgeek.png";
 import yes from "../assets/images/projectsimg/yes.png";
 import casa from "../assets/images/projectsimg/casa.png";
+import eaneer from "../assets/images/projectsimg/eaneer.png";
 const Projects = () => {
   const projects = [
     {
@@ -20,6 +21,11 @@ const Projects = () => {
       titledCard: "CasaTourat",
       cardLink: "https://casatourat.ma/",
       imageSrc: casa,
+    },
+    {
+      titledCard: "eaneer",
+      cardLink: "https://www.eaneer.com/",
+      imageSrc: eaneer,
     },
   ];
   return (
